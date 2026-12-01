@@ -99,6 +99,13 @@ $config = new WipopClientConfiguration(
 );
 ```
 
+Cada entorno usa esta URL base de la API:
+
+| Entorno | URL base |
+| --- | --- |
+| `Environment::SANDBOX` | `https://sand-api.wipop.es` |
+| `Environment::PRODUCTION` | `https://api.wipop.es` |
+
 ### Configuración HTTP
 
 ```php
